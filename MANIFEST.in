@@ -1,2 +1,5 @@
 include README.md
 recursive-include octoprint_tempsgraph *
+recursive-include octoprint_sidebartempgraph/templates *
+recursive-include octoprint_sidebartempgraph/translations *
+recursive-include octoprint_sidebartempgraph/static *

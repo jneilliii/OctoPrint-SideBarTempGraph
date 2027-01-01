@@ -17,6 +17,11 @@ class SideBarTempGraph(octoprint.plugin.SettingsPlugin,
     def get_assets(self):
         return dict(js=["js/sidebartempgraph.js"],css=["css/sidebartempgraph.css"])
 
+    ##~~ TemplatePlugin mixin
+
+    def is_template_autoescaped(self):
+        return True
+
     ##~~ Softwareupdate hook
 
     def get_update_information(self):
